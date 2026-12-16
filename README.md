@@ -11,19 +11,19 @@ This repository documents my Azure learning journey, from certification prep to 
 
 | Date | AZ-305 | Applied Skills | Total |
 |------|------|------|-------|
+| Wed, Dec 16 |  |  |  |
 | Tue, Dec 15 |  |  |  |
 | Mon, Dec 14 |  |  |  |
 | Sun, Dec 13 |  |  |  |
 | Sat, Dec 12 |  |  |  |
 | Fri, Dec 11 |  |  |  |
 | Thu, Dec 10 |  |  |  |
-| Wed, Dec 09 |  |  |  |
 | **Weekly Total** | **0.0h** | **0.0h** | **0.0h** |
 | ***Running Total*** | ***66.3h*** | ***76.6h*** | ***142.9h*** |
 
 *Activity Levels: 🟡 Low (< 1hr) | 🟢 Medium (1-2hrs) | 🟣 High (> 2hrs)*
 
-*Last updated: December 15, 2026 at 04:36 CST*
+*Last updated: December 16, 2026 at 00:21 CST*
 
 <!-- COMMIT_STATS_END -->
 
@@ -35,7 +35,7 @@ Progress trackers, detailed study notes, practice exams, and hands-on labs:
 
 | Exam | Description | Status | Duration | Days Studied | Hours Committed |
 |------|-------------|--------|---------|-------------|-----------------|
-| [**AZ‑305**](certs/AZ-305/README.md) | Azure Solutions Architect Expert | In Progress | 5/30/26 – 12/15/26 (200d) | 38 | 66.2h |
+| [**AZ‑305**](certs/AZ-305/README.md) | Azure Solutions Architect Expert | In Progress | 5/30/26 – 12/16/26 (201d) | 38 | 66.2h |
 | [**SC‑300**](certs/Inactive/SC-300/README.md) | Microsoft Identity and Access Administrator | Completed | 4/22/26 – 5/29/26 (37d) | 36 | 83.7h |
 | [**AZ‑104**](certs/Inactive/AZ-104/README.md) | Azure Administrator Associate | Completed | 1/15/26 – 3/30/26 (74d) |  | |
 | [**AI‑900**](certs/Inactive/AI-900/README.md) | Azure AI Fundamentals | Completed | 1/14/26 – 2/9/26 (26d) |  |  |
