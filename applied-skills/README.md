@@ -13,7 +13,7 @@ The status and repository fields are maintained manually. Study dates, distinct 
 |:---|:--------------|:------------|:-------|:-----------|:--------------|:-------------|-------------:|----------------:|
 | ALZ | Azure Landing Zones | Plan, deploy, and operate Azure landing zones using the ALZ Terraform Accelerator and Azure Verified Modules. | In Progress | [Repository](https://github.com/Greg-T8/ALZ) | 7/14/26 | 9/12/26 | 36 | 74.2h |
 | AMBA | Azure Monitor Baseline Alerts | Deploy and operate policy-driven Azure Monitor baseline alerts for Azure landing zones. | Not Started | TBD | — | — | 0 | 0.0h |
-| AVS | Azure VMware Solution | Develop practical proficiency with AVS architecture, connectivity, migration, security, storage, and operations. | Paused | [Repository](https://github.com/Greg-T8/LearningAVS) | 7/25/26 | 7/25/26 | 1 | 2.3h |
+| AVS | Azure VMware Solution | Develop practical proficiency with AVS architecture, connectivity, migration, security, storage, and operations. | Paused | [Repository](https://github.com/Greg-T8/Learning/tree/main/avs) | 7/25/26 | 7/25/26 | 1 | 2.3h |
 | SQL-AOAG | SQL Server Always On Availability Groups | Build operational knowledge of SQL Server Always On availability groups, including design, deployment, failover, and troubleshooting. | Not Started | TBD | — | — | 0 | 0.0h |
 <!-- APPLIED_SKILLS_CATALOG_END -->
 
